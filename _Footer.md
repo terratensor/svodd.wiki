@@ -1,0 +1,1 @@
+### Для новичков: [дать знать о желании подключиться к проекту](https://github.com/audetv/fct-search/discussions/71)
